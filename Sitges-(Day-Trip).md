@@ -5,6 +5,6 @@
 
 ## Restaurants
 
-[Puertecillo](https://goo.gl/maps/7vbBw18fK7ZUSmF66)
+### [Puertecillo](https://goo.gl/maps/7vbBw18fK7ZUSmF66)
 - Order seafood by the weight
 - About 25 EUR per person
