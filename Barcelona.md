@@ -29,8 +29,7 @@
 - Tapas to get:
     - Patatas bravas
     - Pan de coca con tomate de colgar
-- Their sister restaurant, Casa Lola, has six varieties of sangria, two of which
-they sell at Elsa y Fred
+- Their sister restaurant, Casa Lola, has six varieties of sangria, two of which they sell at Elsa y Fred
 - About 25 EUR per person
 
 ### [Bormuth](https://en.bormuthbarcelona.com/)
@@ -44,13 +43,12 @@ they sell at Elsa y Fred
 
 ### [La Mar Salada](https://www.lamarsalada.cat/ca/)
 - Paella
-    - If you find a paella at any other restaurant that isn't _at least_ 20 EUR
-    per person and doesn't come in a cast iron paellera, *don't* get it. Those
-    paellas are frozen and microwaved
+    - If you find a paella at any other restaurant that isn't _at least_ 20 EUR per person and doesn't come in a cast iron paellera, *don't*
+      get it. Those paellas are frozen and microwaved
 - About 25 EUR per person
 
 ### Other
-- Churros/xurros con chocolate/xocolate
+- Churros con chocolate (also called xurros con xocolate)
 
 ## Drinks
 
@@ -62,5 +60,40 @@ they sell at Elsa y Fred
 
 ### [Dux](https://duxborne.com/)
 - Spanish-style gin and tonics
-    - Don't get the cryo-infused gin and tonics. The taste isn't really changed
-    at all, but it costs a lot more
+    - Don't get the cryo-infused gin and tonics. The taste isn't really changed at all, but it costs a lot more
+
+### [Old Fashioned Gin Tonic and Cocktail Bar](https://goo.gl/maps/Fv6k6bUM4TX9Eodx5)
+- Spanish-style gin and tonics
+
+## Things to do
+
+### [Palau de la Musica Catalana](https://goo.gl/maps/wemy5gVjvYvGfwgG8)
+- Intimate concert hall in a modernist style designed by Gaudi's teacher, Lluís Domènech i Montaner
+- Take a guided tour of the gorgeous interior and catch a concert at the hall in the evening
+
+### [La Sagrada Familia](https://goo.gl/maps/4NdpbzLWgYM5PbMe6)
+- Modernist basilica designed by Antoni Gaudi and considered to be his magnum opus
+- Take a guided tour of the space
+- The best time to visit is about two hours before sunset on a sunny day when the sunlight coming in through the stained glass bathes the
+  interior in a firey light
+
+### [Park Guell](https://goo.gl/maps/zif9uT99vebJY6SA7)
+- Beautiful city park designed by Gaudi with trencadis mosaics and forests of columns
+- Visit early in the day to avoid crowds!
+
+### [Casa Battlo](https://goo.gl/maps/Fv6k6bUM4TX9Eodx5)
+- Modernist apartment complex designed by Gaudi
+- If you're pressed for time, this is one of Gaudi's works you can skip
+
+### [La Pedrera](https://goo.gl/maps/mKiz9baee7UhFKPA8)
+- Modernist apartment complex designed by Gaudi
+- If you're pressed for time, this is one of Gaudi's works you can skip
+
+### [E-Bike Tour of Cava Wine Region](https://bikemotions.es/en/)
+- *Definitely* book the full-day tour. The second winery specializes in aged cava and it is _amazing_
+    - If you do the full-day tour and go to Cava Guilera, say hi to Marta for us!
+
+### [Paella Cooking Class](https://www.tripadvisor.com/AttractionProductReview-g187497-d11990696-Interactive_Spanish_Cooking_Experience_in_Barcelona-Barcelona_Catalonia.html)
+- A guided trip to the Boqueria market to buy fresh seafood with a guided class on cooking paella
+- Your ability to participate in the class depends on how many people there are
+- Remember that it will be *two hours* into the class that you'll get to eat, so plan accordingly!
