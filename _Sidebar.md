@@ -3,3 +3,4 @@
         - [Barcelona](https://github.com/kchenweijie/spain-recs/wiki/Barcelona)
     - Day Trips
         - [Sitges](https://github.com/kchenweijie/spain-recs/wiki/Sitges-(Day-Trip))
+    - [Unvisited](https://github.com/kchenweijie/spain-recs/wiki/Catalonia-Unvisited)
