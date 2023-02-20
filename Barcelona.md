@@ -89,6 +89,10 @@
 - Modernist apartment complex designed by Gaudi
 - If you're pressed for time, this is one of Gaudi's works you can skip
 
+### [Free Walking Tour](https://www.guruwalk.com/walks/564-free-tour-of-the-old-town-of-barcelona-gothic-quarter-and-borne)
+- Great way to learn about the history and culture of the city
+- Usually run by locals so a good way to get recommendations and get your bearings if you'll be in the city for a while
+
 ### [E-Bike Tour of Cava Wine Region](https://bikemotions.es/en/)
 - *Definitely* book the full-day tour. The second winery specializes in aged cava and it is _amazing_
     - If you do the full-day tour and go to Cava Guilera, say hi to Marta for us!
