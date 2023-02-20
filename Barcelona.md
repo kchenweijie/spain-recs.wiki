@@ -8,6 +8,7 @@
 ### [Cinc Sentits](https://cincsentits.com/en/)
 - Modern take on traditional Catalonian foods
 - Two Michelin stars
+- Overall an amazing experience and our favorite Michelin starred restaurant we've visited
 - About 250 EUR per person for the full tasting menu with wine pairing
 
 ### [Ziryab](https://ziryab.es/tapas/)
@@ -46,6 +47,10 @@
     - If you find a paella at any other restaurant that isn't _at least_ 20 EUR per person and doesn't come in a cast iron paellera, *don't*
       get it. Those paellas are frozen and microwaved
 - About 25 EUR per person
+
+### [Patisseria Hofmann](https://goo.gl/maps/RtVoJjAevWqNyLmG9)
+- Their mascarpone-filled croissants are amazing, according to Amy
+- Don't go too late in the day: they do sell out of things!
 
 ### Other
 - Churros con chocolate (also called xurros con xocolate)
@@ -93,6 +98,17 @@
 - Great way to learn about the history and culture of the city
 - Usually run by locals so a good way to get recommendations and get your bearings if you'll be in the city for a while
 
+### [Mercado de la Boqueria](https://goo.gl/maps/4YgiwUCz96KJSu1y8)
+- Biggest market in Barcelona
+- Lots of little things to pick at and eat
+- Can get a bit crowded
+
+### [Mercat de Santa Caterina](https://goo.gl/maps/QBJ9UzbU4TBuwZZJ6)
+- A smaller market with seafood restaurants around it if the Boqueria is too crowded
+
+### [Museu d'Historia de Catalunya](https://goo.gl/maps/L8PHuFshKNst3Txx7)
+- Catalonian history museum tracing the events and people who shaped Catalonia from prehistoric times to today
+
 ### [E-Bike Tour of Cava Wine Region](https://bikemotions.es/en/)
 - *Definitely* book the full-day tour. The second winery specializes in aged cava and it is _amazing_
     - If you do the full-day tour and go to Cava Guilera, say hi to Marta for us!
@@ -101,3 +117,7 @@
 - A guided trip to the Boqueria market to buy fresh seafood with a guided class on cooking paella
 - Your ability to participate in the class depends on how many people there are
 - Remember that it will be *two hours* into the class that you'll get to eat, so plan accordingly!
+
+### [Camp Nou](https://goo.gl/maps/dHherVjvtH9LNLaQA)
+- Home field of FC Barcelona
+- A must-visit if soccer is your thing
