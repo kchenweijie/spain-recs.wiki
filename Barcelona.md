@@ -115,6 +115,8 @@
 - Your ability to participate in the class depends on how many people there are
 - Remember that it will be *two hours* into the class that you'll get to eat, so plan accordingly!
 
+#### Day Trip to Sitges
+
 ### Honorable Mentions
 
 #### [Casa Battlo](https://goo.gl/maps/Fv6k6bUM4TX9Eodx5)
