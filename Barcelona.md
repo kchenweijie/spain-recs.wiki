@@ -1,5 +1,3 @@
-# Barcelona
-
 - Big city
 - Very different culture from the rest of Spain
 - Fun to pick up some Catalonian while you're there
