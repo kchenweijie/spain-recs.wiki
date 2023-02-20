@@ -5,7 +5,7 @@
 - Fun to pick up some Catalonian while you're there
 - Great city for modernist architecture
 
-## Restaurants
+## Food
 
 ### [Cinc Sentits](https://cincsentits.com/en/)
 - Modern take on traditional Catalonian foods
@@ -51,7 +51,7 @@ they sell at Elsa y Fred
     paellas are frozen and microwaved
 - About 25 EUR per person
 
-### Other things to try
+### Other
 - Churros/xurros con chocolate/xocolate
 
 ## Drinks
